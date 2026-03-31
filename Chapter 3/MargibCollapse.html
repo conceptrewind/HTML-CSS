@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Margin Collapse</title>
+    <style>
+        */{
+            margin: 0;
+            padding: 0;
+        }
+        .box1{
+            background-color: aqua;
+            color: black;
+            margin: 30px;
+            border: 2px solid black ;
+        }
+        .box2{
+            background-color: red;
+            color: white;
+            margin: 30px;
+            padding: 30px;
+            border: 1px solid grey;
+            box-sizing: border-box;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box1">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora sed totam, explicabo, iste aliquam cum natus quibusdam perspiciatis facere culpa assumenda adipisci impedit molestias mollitia libero magni nihil autem velit. Est aut laboriosam magnam.
+    <div class="box2">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit, ipsam eos sit quo illum doloribus reiciendis, saepe laudantium explicabo ratione ullam iusto non at amet. Veniam sapiente illo molestiae commodi dolores officiis autem iure asperiores, harum, id numquam quibusdam tenetur, quisquam mollitia.
+    </div>
+    </div>
+</body>
+</html>

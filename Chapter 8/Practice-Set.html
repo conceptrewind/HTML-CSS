@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PracticeSet</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .progressbar{
+            background-color: red;
+            height: 3px;
+            width: 100vw;
+            animation: load 3s ease-in-out infinite;
+        }
+        header{
+            height: 122px;
+            background-color: black;
+        }
+        main{
+            height: 899px;
+            background-color: blue;
+        }
+        @keyframes load{
+            0%{
+                width: 0;
+            }
+            50%{
+                width: 60vw;
+            }
+            100%{
+                width: 100vw;
+            }
+        }
+        @keyframes rotate{
+            0%{
+                transform: rotate(0deg);
+            }
+            100%{
+                transform: rotate(360deg);
+            }
+        }
+        /* img{
+            animation: rotate 1s ease-in infinite ;
+        } */
+         .slider{
+            background-color: aqua;
+            height: 523px;
+            width: 100vw;
+         }
+    </style>
+</head>
+<body>
+    <div class="progressbar"></div>
+    <header></header>
+    <main>
+        <!-- <img src="dragon.png" alt="" width="122px"> -->
+         <div class="slider">
+
+         </div>
+    </main>
+</body>
+</html>

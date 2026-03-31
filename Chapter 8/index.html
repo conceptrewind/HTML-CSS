@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform</title>
+    <style>
+        .container{
+            background-color: rebeccapurple;
+            color: white;
+            height: 445px;
+            
+        }
+        .box{
+            border: 5px solid yellow;
+            /* transform: translate(134px , 56px) rotate(45deg); */
+            transform-origin: 0;
+            /* transform: scale( 4, 7); */
+            /* transform: skew(4deg , 6deg); */
+            display: inline-block;
+            /* transform: translate(134px, 56px) rotateX('45deg');
+            background-image: url(scenery.jpg);
+            height: auto; */
+        }
+        img{
+            width: 455px;
+            transition-property: width;
+            transition-duration: .1s;
+            transition-timing-function: ease-in;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <img id="myImage" src="https://source.unsplash.com/960x520/?nature,water">
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,3 @@
+Step-By-Step Clone Project
+
+Create a homepage for an ecommerce website using media queries to make it responsive. 
